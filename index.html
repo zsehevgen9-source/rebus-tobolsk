@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ребус: угадай город</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#1f4fd1,#0d1f5c);--card:light-dark(#fff,#f4f1ea);--ink:#14213d;--acc:#ffc93c;--red:#e63946}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--bg);color:#fff;font:17px/1.5 Rubik,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;padding:28px 16px 40px;overflow-x:clip}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.05;margin:0 0 6px;font-weight:800;text-align:center}
+p.sub{margin:0 0 26px;opacity:.85;text-align:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<h1>Разгадай ребус</h1>
+<p class="sub">Здесь спрятано название сибирского города</p>
+
+<style>
+.board{background:var(--card);color:var(--ink);border-radius:22px;padding:28px 20px;width:min(1040px,100%);display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:18px 26px;box-shadow:0 14px 0 rgba(0,0,0,.18)}
+.it{display:flex;flex-direction:column;align-items:center}
+.it svg{width:clamp(110px,20vw,170px);height:auto;display:block}
+.tag{height:54px;display:flex;align-items:center;font-weight:800;font-size:42px;line-height:1}
+.x{position:relative;padding:0 6px}
+.x::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:6px;background:var(--red);border-radius:3px;transform:rotate(-20deg)}
+.com{font-weight:800;font-size:60px;line-height:.6;color:var(--ink);align-self:flex-end;margin-left:2px}
+.row{display:flex;align-items:flex-end}
+.big{font-weight:800;font-size:clamp(90px,16vw,140px);line-height:.9;color:var(--ink)}
+</style>
+<div class="board" aria-label="Ребус">
+<div class="it">
+<div class="tag"></div>
+<div class="row">
+<svg viewBox="0 0 160 140" aria-label="торт">
+<rect x="20" y="70" width="120" height="50" rx="8" fill="#f7a8c4"/>
+<rect x="20" y="70" width="120" height="14" fill="#fff"/>
+<path d="M20 84q10 12 20 0t20 0 20 0 20 0 20 0 20 0" fill="#fff"/>
+<rect x="32" y="40" width="96" height="32" rx="6" fill="#ffd6e4"/>
+<path d="M32 50q8 10 16 0t16 0 16 0 16 0 16 0 16 0" fill="#fff"/>
+<rect x="10" y="118" width="140" height="10" rx="5" fill="#c9cdd6"/>
+<rect x="58" y="16" width="7" height="26" rx="3" fill="#4f7cff"/><rect x="95" y="16" width="7" height="26" rx="3" fill="#4f7cff"/>
+<path d="M61.5 4q6 7 0 12q-6-5 0-12M98.5 4q6 7 0 12q-6-5 0-12" fill="#ffb703"/>
+<circle cx="50" cy="100" r="5" fill="#e63946"/><circle cx="80" cy="104" r="5" fill="#e63946"/><circle cx="110" cy="100" r="5" fill="#e63946"/>
+</svg>
+<span class="com">,,</span>
+</div>
+</div>
+
+<div class="it">
+<div class="tag"><span class="x">Т</span></div>
+<svg viewBox="0 0 160 140" aria-label="болт">
+<polygon points="30,25 55,10 80,25 80,55 55,70 30,55" fill="#8d99ae" stroke="#4a5568" stroke-width="4" transform="translate(-8 0)"/>
+<rect x="65" y="27" width="85" height="26" rx="4" fill="#adb5bd" stroke="#4a5568" stroke-width="4"/>
+<g stroke="#4a5568" stroke-width="3">
+<line x1="78" y1="27" x2="72" y2="53"/><line x1="90" y1="27" x2="84" y2="53"/><line x1="102" y1="27" x2="96" y2="53"/><line x1="114" y1="27" x2="108" y2="53"/><line x1="126" y1="27" x2="120" y2="53"/><line x1="138" y1="27" x2="132" y2="53"/>
+</g>
+<rect x="10" y="100" width="140" height="10" rx="5" fill="#c9cdd6"/>
+</svg>
+</div>
+
+<div class="it"><span class="big">Ь</span></div>
+
+<div class="it">
+<div class="tag"><span class="x">О</span></div>
+<svg viewBox="0 0 160 140" aria-label="сок">
+<path d="M45 30h70l-9 98H54z" fill="#e8f1ff" stroke="#4a5568" stroke-width="4" stroke-linejoin="round"/>
+<path d="M49 52h62l-7 72H56z" fill="#ff9f1c"/>
+<rect x="92" y="2" width="7" height="70" rx="3" fill="#e63946" transform="rotate(14 95 40)"/>
+<circle cx="118" cy="34" r="20" fill="#ffbf47" stroke="#e07a00" stroke-width="4"/>
+<g stroke="#e07a00" stroke-width="3"><line x1="118" y1="16" x2="118" y2="52"/><line x1="100" y1="34" x2="136" y2="34"/><line x1="105" y1="21" x2="131" y2="47"/><line x1="131" y1="21" x2="105" y2="47"/></g>
+<circle cx="118" cy="34" r="20" fill="none" stroke="#e07a00" stroke-width="4"/>
+</svg>
+</div>
+</div>
+
+<style>
+.ctl{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+button{font:800 18px Rubik,sans-serif;min-height:48px;padding:0 24px;border:0;border-radius:14px;background:var(--acc);color:var(--ink);cursor:pointer}
+button.ghost{background:rgba(255,255,255,.16);color:#fff}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#out{margin-top:22px;text-align:center;min-height:60px}
+#out .ans{font-size:clamp(36px,8vw,60px);font-weight:800;letter-spacing:.04em;color:var(--acc)}
+#out .how{opacity:.9;max-width:620px}
+.rules{margin-top:26px;max-width:620px;font-size:15px;opacity:.8;text-align:center}
+</style>
+<div class="ctl">
+<button id="hint" class="ghost">Подсказка</button>
+<button id="show">Показать ответ</button>
+</div>
+<div id="out" aria-live="polite"></div>
+<p class="rules">Как читать: запятые после картинки убирают буквы с конца слова, зачёркнутая буква над картинкой — убрать эту букву из слова.</p>
+
+<script>
+{
+const out=document.getElementById('out');
+document.getElementById('hint').addEventListener('click',()=>{
+out.innerHTML='<div class="how">Город стоит на слиянии рек Иртыш и Тобол. В нём есть единственный в Сибири каменный кремль.</div>';
+});
+document.getElementById('show').addEventListener('click',()=>{
+out.innerHTML='<div class="ans">ТОБОЛЬСК</div><div class="how">ТОРТ без двух последних букв → ТО · БОЛТ без Т → БОЛ · Ь · СОК без О → СК</div>';
+});
+}
+</script>
+</body>
+</html>
